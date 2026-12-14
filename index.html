@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>HCT 팀 업무보드</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">H</span> HCT 팀 업무보드</div>
+    <div class="sync" id="sync" title="저장 상태"><span class="dot"></span><span id="syncText">연결 중…</span></div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">팀 업무 관리</p>
+        <h1>업무 배정 · 주간 현황</h1>
+        <p class="sub">프로젝트에 속하지 않는 일도 등록하고, 담당자와 마감부터 완료까지 관리하세요.</p>
+      </div>
+      <div class="hero-actions">
+        <label class="inline">내 이름
+          <select id="meSelect"></select>
+        </label>
+        <button class="btn" data-act="refresh">새로고침</button>
+        <button class="btn ghost" data-act="openConnect" title="저장소 연결 설정">⚙</button>
+      </div>
+    </section>
+
+    <section class="stats" id="stats"></section>
+
+    <nav class="tabs" id="tabs">
+      <button data-tab="mine">내 업무</button>
+      <button data-tab="team">팀 업무</button>
+      <button data-tab="check">마감 점검</button>
+      <button data-tab="calendar">일정표</button>
+      <button data-tab="history">완료 내역</button>
+      <button data-tab="weekly">주간 완료</button>
+    </nav>
+    <p class="notice" id="notice"></p>
+
+    <div id="view"></div>
+  </main>
+
+  <div class="toast" id="toast" hidden></div>
+  <div id="modalRoot"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
