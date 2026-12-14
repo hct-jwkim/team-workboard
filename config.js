@@ -3,5 +3,5 @@
 // 비워 두면 각 기기에서 ⚙ 버튼으로 주소를 직접 입력할 수 있습니다.
 // 팀 비밀번호는 여기에 적지 마세요. 처음 접속할 때 각자 입력합니다.
 window.WORKBOARD_CONFIG = {
-  apiUrl: ''
+  apiUrl: 'https://script.google.com/macros/s/AKfycbzXg4dx3-xVPtazD_kiWSFCGK82jGYM1H7DATQqo4MWZENzYJi54B_1b65O70vSCTaNwg/exec'
 };
