@@ -149,7 +149,7 @@
   }
   async function pull(force) {
     if (isLocal()) { setSync('local', '이 기기에만 저장'); return; }
-    if (!teamKey()) { setSync('err', '비밀번호 필요'); openConnect(true); return; }
+    if (!teamKey()) { lastError = '팀 비밀번호를 입력해 주세요.'; setSync('err', '비밀번호 필요'); openConnect(true); return; }
     if (sending) return;
     try {
       setSync('busy', '불러오는 중…');
