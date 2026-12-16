@@ -28,6 +28,12 @@ function onOpen() {
     .createMenu('업무보드')
     .addItem('팀 비밀번호 설정', 'setTeamKey')
     .addItem('시트 준비(탭·머리글 만들기)', 'setupSheets')
+    .addSeparator()
+    .addItem('노션 토큰 설정', 'nsSetToken')
+    .addItem('노션 동기화 미리보기', 'nsPreview')
+    .addItem('노션 동기화 켜기 (업무일 오전 8시)', 'nsEnable')
+    .addItem('노션 지금 동기화', 'nsSyncNow')
+    .addItem('노션 동기화 끄기', 'nsDisable')
     .addToUi();
 }
 
